@@ -46723,8 +46723,11 @@ components:
           example: abcd1234cdef1234abcd1234cdef1234
           type: string
         content:
-          description: Translation content
+          description: "Translation content. Send an empty string or `null` to create\
+            \ the translation with empty content. The Phrase CLI drops `null` values\
+            \ before sending, so use an empty string there."
           example: My translation
+          nullable: true
           type: string
         plural_suffix:
           description: "Plural suffix. Can be one of: zero, one, two, few, many, other.\
