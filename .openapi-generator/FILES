@@ -218,6 +218,7 @@ docs/LocaleDownloadResult.md
 docs/LocaleDownloadsApi.md
 docs/LocalePreview.md
 docs/LocalePreview1.md
+docs/LocalePreviewGlobal.md
 docs/LocaleReport.md
 docs/LocaleStatistics.md
 docs/LocaleTeamPreview.md
@@ -507,6 +508,7 @@ model_locale_download_params.go
 model_locale_download_result.go
 model_locale_preview.go
 model_locale_preview_1.go
+model_locale_preview_global.go
 model_locale_report.go
 model_locale_statistics.go
 model_locale_team_preview.go

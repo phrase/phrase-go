@@ -40222,6 +40222,23 @@ components:
           type: string
       title: locale_preview
       type: object
+    locale_preview_global:
+      example:
+        id: abcd1234cdef1234abcd1234cdef1234
+        name: English
+        code: en-GB
+      properties:
+        id:
+          description: The ID of the locale. Global Job Templates will return `null`
+            here.
+          nullable: true
+          type: string
+        name:
+          type: string
+        code:
+          type: string
+      title: locale_preview_global
+      type: object
     locale:
       example:
         id: abcd1234cdef1234abcd1234cdef1234
@@ -41935,7 +41952,7 @@ components:
         job_template:
           $ref: '#/components/schemas/job_template_preview'
         locale:
-          $ref: '#/components/schemas/locale_preview'
+          $ref: '#/components/schemas/locale_preview_global'
         users:
           items:
             $ref: '#/components/schemas/locale_user_preview'
