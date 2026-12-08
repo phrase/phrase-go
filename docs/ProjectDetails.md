@@ -39,6 +39,7 @@ Name | Type | Description | Notes
 **PlaceholderStyles** | **[]string** |  | [optional] 
 **Branch** | [**Branch**](Branch.md) |  | [optional] 
 **Note** | [**Note**](Note.md) |  | [optional] 
+**ContentGroupId** | Pointer to **NullableString** | Identifier of the Content group connected to this project. Returns null when no content group is set. For branch projects, the value is inherited from the main project.  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

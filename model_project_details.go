@@ -41,4 +41,6 @@ type ProjectDetails struct {
 	PlaceholderStyles                              []string    `json:"placeholder_styles,omitempty"`
 	Branch                                         Branch      `json:"branch,omitempty"`
 	Note                                           Note        `json:"note,omitempty"`
+	// Identifier of the Content group connected to this project. Returns null when no content group is set. For branch projects, the value is inherited from the main project.
+	ContentGroupId *NullableString `json:"content_group_id,omitempty"`
 }

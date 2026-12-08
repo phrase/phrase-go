@@ -76,4 +76,6 @@ type ProjectUpdateParameters struct {
 	TranslationKeysSortCollation string `json:"translation_keys_sort_collation,omitempty"`
 	// (Optional) CLDR plural-rule version used by the project. Pass `legacy` for pre-CLDR pluralization behaviour, or a CLDR version string such as `cldr48`. Also used as the default version for the ICU skeleton endpoint (`POST /icu/skeleton`) when its own `cldr_version` parameter is omitted.
 	CldrVersion string `json:"cldr_version,omitempty"`
+	// Identifier of a Content group to connect to this project. Send an empty string to remove the content group. The group must be a user group within the account's organization; system groups are not allowed. Omitting this field leaves the content group unchanged. An unchanged value is not re-verified against Control Hub.
+	ContentGroupId *NullableString `json:"content_group_id,omitempty"`
 }

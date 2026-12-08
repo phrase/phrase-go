@@ -40795,6 +40795,12 @@ components:
             $ref: '#/components/schemas/branch'
           note:
             $ref: '#/components/schemas/note'
+          content_group_id:
+            description: |
+              Identifier of the Content group connected to this project. Returns null when no content group is set. For branch projects, the value is inherited from the main project.
+            example: b4f1e2a3-1234-5678-abcd-ef0123456789
+            nullable: true
+            type: string
         title: project_details
         type: object
     styleguide:
@@ -45156,6 +45162,12 @@ components:
           items:
             $ref: '#/components/schemas/placeholder_style'
           type: array
+        content_group_id:
+          description: |
+            Identifier of a Content group to connect to this project. The group must be a user group within the account's organization; system groups are not allowed. Omit to create the project without a content group.
+          example: b4f1e2a3-1234-5678-abcd-ef0123456789
+          nullable: true
+          type: string
       required:
       - name
       title: project/create/parameters
@@ -45358,6 +45370,12 @@ components:
             \ endpoint (`POST /icu/skeleton`) when its own `cldr_version` parameter\
             \ is omitted."
           example: legacy
+          type: string
+        content_group_id:
+          description: |
+            Identifier of a Content group to connect to this project. Send an empty string to remove the content group. The group must be a user group within the account's organization; system groups are not allowed. Omitting this field leaves the content group unchanged. An unchanged value is not re-verified against Control Hub.
+          example: b4f1e2a3-1234-5678-abcd-ef0123456789
+          nullable: true
           type: string
       title: project/update/parameters
       type: object

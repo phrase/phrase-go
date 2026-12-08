@@ -78,4 +78,6 @@ type ProjectCreateParameters struct {
 	CldrVersion string `json:"cldr_version,omitempty"`
 	// (Optional) List of placeholder styles enabled for the project.
 	PlaceholderStyles []string `json:"placeholder_styles,omitempty"`
+	// Identifier of a Content group to connect to this project. The group must be a user group within the account's organization; system groups are not allowed. Omit to create the project without a content group.
+	ContentGroupId *NullableString `json:"content_group_id,omitempty"`
 }
