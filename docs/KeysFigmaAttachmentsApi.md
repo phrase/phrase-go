@@ -11,11 +11,11 @@ Method | HTTP request | Description
 
 ## FigmaAttachmentAttachToKey
 
-> FigmaAttachmentAttachToKey(ctx, projectId, figmaAttachmentId, id, optional)
+> FigmaAttachmentAttachToKey(ctx, projectId, figmaAttachmentId, figmaAttachmentKeysCreateParameters, optional)
 
 Attach the Figma attachment to a key
 
-Attach the Figma attachment to a key
+Attach the Figma attachment to a key.
 
 ### Required Parameters
 
@@ -25,7 +25,7 @@ Name | Type | Description  | Notes
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
 **projectId** | **string**| Project ID | 
 **figmaAttachmentId** | **string**| Figma attachment ID | 
-**id** | **string**| ID | 
+**figmaAttachmentKeysCreateParameters** | [**FigmaAttachmentKeysCreateParameters**](FigmaAttachmentKeysCreateParameters.md)|  | 
  **optional** | ***FigmaAttachmentAttachToKeyOpts** | optional parameters | nil if no parameters
 
 ### Optional Parameters
@@ -36,7 +36,6 @@ Optional parameters are passed through a pointer to a FigmaAttachmentAttachToKey
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **xPhraseAppOTP** | **optional.String**| Two-Factor-Authentication token (optional) | 
-**branch** | **optional.String**| specify the branch to use | 
 
 ### Return type
 
@@ -48,8 +47,8 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
-- **Content-Type**: Not defined
-- **Accept**: Not defined
+- **Content-Type**: application/json
+- **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
 [[Back to Model list]](../README.md#documentation-for-models)

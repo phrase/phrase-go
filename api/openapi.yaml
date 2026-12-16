@@ -1740,7 +1740,7 @@ paths:
       x-cli-version: "2.13"
   /projects/{project_id}/figma_attachments/{figma_attachment_id}/keys:
     post:
-      description: Attach the Figma attachment to a key
+      description: Attach the Figma attachment to a key.
       operationId: figma_attachment/attach_to_key
       parameters:
       - description: Two-Factor-Authentication token (optional)
@@ -1767,23 +1767,12 @@ paths:
         schema:
           type: string
         style: simple
-      - description: ID
-        explode: false
-        in: path
-        name: id
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/figma_attachment_keys_create_parameters'
         required: true
-        schema:
-          type: string
-        style: simple
-      - description: specify the branch to use
-        example: my-feature-branch
-        explode: true
-        in: query
-        name: branch
-        required: false
-        schema:
-          type: string
-        style: form
       responses:
         "204":
           description: The resource was deleted successfully.
@@ -1805,10 +1794,42 @@ paths:
               $ref: '#/components/headers/X-Rate-Limit-Remaining'
             X-Rate-Limit-Reset:
               $ref: '#/components/headers/X-Rate-Limit-Reset'
+        "401":
+          description: "Unauthorized. Authentication failed because the access token\
+            \ is missing, expired, or invalid. Supply a valid access token and retry."
+        "403":
+          description: "Forbidden. The credentials are valid but not permitted for\
+            \ this request: the access token may lack the required scope, the user\
+            \ may lack permission on the resource, or the account plan may not include\
+            \ the feature. Use a token with the required scope on an account and user\
+            \ that hold the necessary permissions."
+          headers:
+            X-Rate-Limit-Limit:
+              $ref: '#/components/headers/X-Rate-Limit-Limit'
+            X-Rate-Limit-Remaining:
+              $ref: '#/components/headers/X-Rate-Limit-Remaining'
+            X-Rate-Limit-Reset:
+              $ref: '#/components/headers/X-Rate-Limit-Reset'
         "404":
           description: "Not found. The requested resource does not exist or is not\
             \ visible to the authenticated user. Verify the identifiers in the request\
             \ path and that the token has access to them, then retry."
+          headers:
+            X-Rate-Limit-Limit:
+              $ref: '#/components/headers/X-Rate-Limit-Limit'
+            X-Rate-Limit-Remaining:
+              $ref: '#/components/headers/X-Rate-Limit-Remaining'
+            X-Rate-Limit-Reset:
+              $ref: '#/components/headers/X-Rate-Limit-Reset'
+        "422":
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/document_delete_422_response'
+          description: "Unprocessable entity. The request was well-formed but failed\
+            \ validation. The response body lists each offending field in the `errors`\
+            \ array, with its resource, field, and a human-readable message. Correct\
+            \ the listed fields and retry."
           headers:
             X-Rate-Limit-Limit:
               $ref: '#/components/headers/X-Rate-Limit-Limit'
@@ -1838,16 +1859,14 @@ paths:
           curl "https://api.phrase.com/v2/projects/:project_id/figma_attachments/:figma_attachment_id/keys" \
             -u USERNAME_OR_ACCESS_TOKEN \
             -X POST \
-            -F branch=my-feature-branch \
-            -F id=key_id \
+            -d '{"id":"abcd1234abcd1234abcd1234abcd1234","branch":"my-feature-branch"}' \
             -H 'Content-Type: application/json'
       - lang: CLI v2
         source: |-
           phrase figma_attachment attach_to_key \
           --project_id <project_id> \
           --figma_attachment_id <figma_attachment_id> \
-          --id <id> \
-          --branch my-feature-branch \
+          --data '{"id":"abcd1234abcd1234abcd1234abcd1234","branch":"my-feature-branch"}' \
           --access_token <token>
       x-cli-version: "2.13"
   /projects/{project_id}/figma_attachments/{figma_attachment_id}/keys/{id}:
@@ -43171,6 +43190,20 @@ components:
           example: https://figma.com/file/xxxxx/sample
           type: string
       title: figma_attachment/update/parameters
+      type: object
+    figma_attachment_keys_create_parameters:
+      properties:
+        id:
+          description: ID of the key to attach the Figma attachment to.
+          example: abcd1234abcd1234abcd1234abcd1234
+          type: string
+        branch:
+          description: specify the branch to use
+          example: my-feature-branch
+          type: string
+      required:
+      - id
+      title: figma_attachment_keys/create/parameters
       type: object
     styleguide_create_parameters:
       properties:

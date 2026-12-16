@@ -130,6 +130,7 @@ docs/DocumentsApi.md
 docs/ErrorError.md
 docs/FigmaAttachment.md
 docs/FigmaAttachmentCreateParameters.md
+docs/FigmaAttachmentKeysCreateParameters.md
 docs/FigmaAttachmentUpdateParameters.md
 docs/FigmaAttachmentsApi.md
 docs/Format.md
@@ -438,6 +439,7 @@ model_error.go
 model_error_error.go
 model_figma_attachment.go
 model_figma_attachment_create_parameters.go
+model_figma_attachment_keys_create_parameters.go
 model_figma_attachment_update_parameters.go
 model_format.go
 model_glossary.go
