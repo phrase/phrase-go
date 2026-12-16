@@ -61,7 +61,7 @@ Name | Type | Description  | Notes
 
 Detach the Figma attachment from a key
 
-Detach the Figma attachment from a key
+Detach the Figma attachment from a key.
 
 ### Required Parameters
 
@@ -95,7 +95,7 @@ Name | Type | Description  | Notes
 ### HTTP request headers
 
 - **Content-Type**: Not defined
-- **Accept**: Not defined
+- **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints)
 [[Back to Model list]](../README.md#documentation-for-models)

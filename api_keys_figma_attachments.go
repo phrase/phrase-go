@@ -131,7 +131,7 @@ type FigmaAttachmentDetachFromKeyOpts struct {
 
 /*
 FigmaAttachmentDetachFromKey Detach the Figma attachment from a key
-Detach the Figma attachment from a key
+Detach the Figma attachment from a key.
   - @param ctx _context.Context - for authentication, logging, cancellation, deadlines, tracing, etc. Passed from http.Request or context.Background().
   - @param projectId Project ID
   - @param figmaAttachmentId Figma attachment ID
@@ -174,7 +174,7 @@ func (a *KeysFigmaAttachmentsApiService) FigmaAttachmentDetachFromKey(ctx _conte
 	}
 
 	// to determine the Accept header
-	localVarHTTPHeaderAccepts := []string{}
+	localVarHTTPHeaderAccepts := []string{"application/json"}
 
 	// set Accept header
 	localVarHTTPHeaderAccept := selectHeaderAccept(localVarHTTPHeaderAccepts)
@@ -216,6 +216,16 @@ func (a *KeysFigmaAttachmentsApiService) FigmaAttachmentDetachFromKey(ctx _conte
 		newErr := GenericOpenAPIError{
 			body:  localVarBody,
 			error: localVarHTTPResponse.Status,
+		}
+		if localVarHTTPResponse.StatusCode == 422 {
+			var v DocumentDelete422Response
+			err = a.client.decode(&v, localVarBody, localVarHTTPResponse.Header.Get("Content-Type"))
+			if err != nil {
+				newErr.error = err.Error()
+				return nil, localVarHTTPResponse, newErr
+			}
+			newErr.model = v
+			return nil, localVarHTTPResponse, newErr
 		}
 		return localVarBody, localVarHTTPResponse, newErr
 	}
