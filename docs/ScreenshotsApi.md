@@ -39,8 +39,8 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **xPhraseAppOTP** | **optional.String**| Two-Factor-Authentication token (optional) | 
 **branch** | **optional.String**| specify the branch to use | 
-**name** | **optional.String**| Display name for the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename. | 
-**description** | **optional.String**| Optional free-text description of the screenshot. | 
+**name** | **optional.String**| Display name of the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename. | 
+**description** | **optional.String**| Description of the screenshot. Optional. | 
 
 ### Return type
 
@@ -158,7 +158,7 @@ Name | Type | Description  | Notes
 
 Update a screenshot
 
-Update an existing screenshot.
+Updates the name or description of an existing screenshot. Omitted fields stay unchanged. The image file and the screenshot markers cannot be changed through this endpoint; to replace the image, delete the screenshot and create a new one. The name must be unique within the project (case-insensitive). 
 
 ### Required Parameters
 

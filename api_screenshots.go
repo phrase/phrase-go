@@ -36,8 +36,8 @@ Creates a screenshot in a project to provide visual context for in-context trans
   - @param optional nil or *ScreenshotCreateOpts - Optional Parameters:
   - @param "XPhraseAppOTP" (optional.String) -  Two-Factor-Authentication token (optional)
   - @param "Branch" (optional.String) -  specify the branch to use
-  - @param "Name" (optional.String) -  Display name for the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename.
-  - @param "Description" (optional.String) -  Optional free-text description of the screenshot.
+  - @param "Name" (optional.String) -  Display name of the screenshot. Must be unique within the project (case-insensitive). When omitted, the name is derived from the uploaded filename.
+  - @param "Description" (optional.String) -  Description of the screenshot. Optional.
 
 @return Screenshot
 */
@@ -377,7 +377,7 @@ type ScreenshotUpdateOpts struct {
 
 /*
 ScreenshotUpdate Update a screenshot
-Update an existing screenshot.
+Updates the name or description of an existing screenshot. Omitted fields stay unchanged. The image file and the screenshot markers cannot be changed through this endpoint; to replace the image, delete the screenshot and create a new one. The name must be unique within the project (case-insensitive).
   - @param ctx _context.Context - for authentication, logging, cancellation, deadlines, tracing, etc. Passed from http.Request or context.Background().
   - @param projectId Project ID
   - @param id ID
