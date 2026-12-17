@@ -4,13 +4,13 @@ All URIs are relative to *https://api.phrase.com/v2*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
-[**AutomationActivate**](AutomationsApi.md#AutomationActivate) | **Post** /accounts/{account_id}/automations/{automation_id}/activate | Activate an automation
+[**AutomationActivate**](AutomationsApi.md#AutomationActivate) | **Post** /accounts/{account_id}/automations/{id}/activate | Activate an automation
 [**AutomationCreate**](AutomationsApi.md#AutomationCreate) | **Post** /accounts/{account_id}/automations | Create an automation
-[**AutomationDeactivate**](AutomationsApi.md#AutomationDeactivate) | **Post** /accounts/{account_id}/automations/{automation_id}/deactivate | Deactivate an automation
-[**AutomationDelete**](AutomationsApi.md#AutomationDelete) | **Delete** /accounts/{account_id}/automations/{automation_id} | Destroy automation
-[**AutomationShow**](AutomationsApi.md#AutomationShow) | **Get** /accounts/{account_id}/automations/{automation_id} | Get a single automation
-[**AutomationTrigger**](AutomationsApi.md#AutomationTrigger) | **Post** /accounts/{account_id}/automations/{automation_id}/trigger | Trigger an automation
-[**AutomationUpdate**](AutomationsApi.md#AutomationUpdate) | **Patch** /accounts/{account_id}/automations/{automation_id} | Update an automation
+[**AutomationDeactivate**](AutomationsApi.md#AutomationDeactivate) | **Post** /accounts/{account_id}/automations/{id}/deactivate | Deactivate an automation
+[**AutomationDelete**](AutomationsApi.md#AutomationDelete) | **Delete** /accounts/{account_id}/automations/{id} | Destroy automation
+[**AutomationShow**](AutomationsApi.md#AutomationShow) | **Get** /accounts/{account_id}/automations/{id} | Get a single automation
+[**AutomationTrigger**](AutomationsApi.md#AutomationTrigger) | **Post** /accounts/{account_id}/automations/{id}/trigger | Trigger an automation
+[**AutomationUpdate**](AutomationsApi.md#AutomationUpdate) | **Patch** /accounts/{account_id}/automations/{id} | Update an automation
 [**AutomationsList**](AutomationsApi.md#AutomationsList) | **Get** /accounts/{account_id}/automations | List automations
 
 
@@ -357,7 +357,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **xPhraseAppOTP** | **optional.String**| Two-Factor-Authentication token (optional) | 
 **page** | **optional.Int32**| Page number | 
-**perPage** | **optional.Int32**| Limit on the number of objects to be returned, between 1 and 100. 25 by default | 
+**perPage** | **optional.Int32**| Limit on the number of objects to be returned, between 1 and 100. 10 by default | 
 
 ### Return type
 

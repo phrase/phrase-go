@@ -13,6 +13,7 @@ Name | Type | Description | Notes
 **JobIds** | **[]string** | Identifiers of the jobs created during this automation run. | [optional] 
 **Project** | [**AutomationEventProject**](AutomationEventProject.md) |  | [optional] 
 **Details** | Pointer to **NullableString** | Error message describing the failure when state is &#x60;failure&#x60;; null otherwise. | [optional] 
+**SkipReason** | Pointer to **NullableString** | Why a successful run created no job on purpose; null otherwise. | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

@@ -15,6 +15,8 @@ type AutomationsCreateParameters struct {
 	Tags []string `json:"tags,omitempty"`
 	// along with time_zone, specifies when the scheduled automation is supposed to run
 	CronSchedule string `json:"cron_schedule,omitempty"`
+	// Only for `schedule` automations. A scheduled run that would add fewer keys than this to a job is skipped; its event has `skip_reason: below_minimum_key_count`. Between 1 and 500000. Defaults to 1.
+	MinimumKeyCount int32 `json:"minimum_key_count,omitempty"`
 	// along with cron_schedule, specifies when the scheduled automation is supposed to run
 	TimeZone string `json:"time_zone,omitempty"`
 	// User ID of the job owner that newly created jobs are assigned to.

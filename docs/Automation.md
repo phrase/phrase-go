@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 **Tags** | **[]string** |  | [optional] 
 **CronSchedule** | **string** |  | [optional] 
 **TimeZone** | **string** |  | [optional] 
-**Account** | [**Account**](Account.md) |  | [optional] 
+**MinimumKeyCount** | Pointer to **NullableInt32** | Minimum number of keys a scheduled run needs to create a job. Only set for &#x60;schedule&#x60; automations. | [optional] 
 **CreatedAt** | [**time.Time**](time.Time.md) |  | [optional] 
 **UpdatedAt** | [**time.Time**](time.Time.md) |  | [optional] 
 

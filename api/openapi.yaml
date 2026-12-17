@@ -36879,8 +36879,8 @@ paths:
         style: form
       - allowEmptyValue: false
         description: "Limit on the number of objects to be returned, between 1 and\
-          \ 100. 25 by default"
-        example: 25
+          \ 100. 10 by default"
+        example: 10
         explode: true
         in: query
         name: per_page
@@ -37101,7 +37101,7 @@ paths:
           --account_id <account_id> \
           --data '{"name":"Schedule Automation - Hourly","trigger":"schedule","project_ids":["1"],"job_template_id":"2","status_filters":["untranslated"],"tag_ids":["3","4"],"cron_schedule":"00 13 * * 1,2","time_zone":"GMT"}' \
           --access_token <token>
-  /accounts/{account_id}/automations/{automation_id}:
+  /accounts/{account_id}/automations/{id}:
     delete:
       description: |
         Destroy an automation of an account.
@@ -37456,7 +37456,7 @@ paths:
           --id <id> \
           --data '{"name":"Schedule Automation - Weekly","tag_ids":["5","6"],time_zone:"UTC"}' \
           --access_token <token>
-  /accounts/{account_id}/automations/{automation_id}/activate:
+  /accounts/{account_id}/automations/{id}/activate:
     post:
       description: |
         Activate an automation.
@@ -37585,7 +37585,7 @@ paths:
           --account_id <account_id> \
           --id <id> \
           --access_token <token>
-  /accounts/{account_id}/automations/{automation_id}/deactivate:
+  /accounts/{account_id}/automations/{id}/deactivate:
     post:
       description: |
         Deactivate an automation.
@@ -37714,7 +37714,7 @@ paths:
           --account_id <account_id> \
           --id <id> \
           --access_token <token>
-  /accounts/{account_id}/automations/{automation_id}/trigger:
+  /accounts/{account_id}/automations/{id}/trigger:
     post:
       description: |
         Trigger an automation.
@@ -37837,7 +37837,7 @@ paths:
           --account_id <account_id> \
           --id <id> \
           --access_token <token>
-  /accounts/{account_id}/automations/{automation_id}/events:
+  /accounts/{account_id}/automations/{id}/events:
     get:
       description: |
         Returns the run history for a specific automation, newest-first.
@@ -37881,8 +37881,8 @@ paths:
         style: form
       - allowEmptyValue: false
         description: "Limit on the number of objects to be returned, between 1 and\
-          \ 100. 25 by default"
-        example: 25
+          \ 100. 10 by default"
+        example: 10
         explode: true
         in: query
         name: per_page
@@ -38072,8 +38072,8 @@ paths:
         style: form
       - allowEmptyValue: false
         description: "Limit on the number of objects to be returned, between 1 and\
-          \ 100. 25 by default"
-        example: 25
+          \ 100. 10 by default"
+        example: 10
         explode: true
         in: query
         name: per_page
@@ -42930,7 +42930,6 @@ components:
         - tag-2
         cron_schedule: "00 13 * * 1,2"
         time_zone: GMT
-        account: account
         created_at: 2021-06-28T09:52:53Z
         updated_at: 2021-06-28T09:52:53Z
       properties:
@@ -42948,6 +42947,7 @@ components:
           enum:
           - schedule
           - upload
+          - upload_batch
           type: string
         status_filters:
           description: translation key statuses used to filter keys that are added
@@ -42990,8 +42990,11 @@ components:
           type: string
         time_zone:
           type: string
-        account:
-          $ref: '#/components/schemas/account'
+        minimum_key_count:
+          description: Minimum number of keys a scheduled run needs to create a job.
+            Only set for `schedule` automations.
+          nullable: true
+          type: integer
         created_at:
           format: date-time
           type: string
@@ -43054,6 +43057,12 @@ components:
         details:
           description: Error message describing the failure when state is `failure`;
             null otherwise.
+          nullable: true
+          type: string
+        skip_reason:
+          description: Why a successful run created no job on purpose; null otherwise.
+          enum:
+          - below_minimum_key_count
           nullable: true
           type: string
       title: automation_event
@@ -47585,6 +47594,7 @@ components:
           enum:
           - schedule
           - upload
+          - upload_batch
           type: string
         project_ids:
           description: |
@@ -47626,6 +47636,13 @@ components:
             \ is supposed to run"
           example: "00 13 * * 1,2"
           type: string
+        minimum_key_count:
+          description: |
+            Only for `schedule` automations. A scheduled run that would add fewer keys than this to a job is skipped; its event has `skip_reason: below_minimum_key_count`. Between 1 and 500000. Defaults to 1.
+          example: 10
+          maximum: 500000
+          minimum: 1
+          type: integer
         time_zone:
           description: "along with cron_schedule, specifies when the scheduled automation\
             \ is supposed to run"
@@ -47662,6 +47679,7 @@ components:
           enum:
           - schedule
           - upload
+          - upload_batch
           type: string
         project_ids:
           description: |
@@ -47701,6 +47719,13 @@ components:
             \ is supposed to run"
           example: "00 13 * * 1,2"
           type: string
+        minimum_key_count:
+          description: |
+            Only for `schedule` automations. A scheduled run that would add fewer keys than this to a job is skipped; its event has `skip_reason: below_minimum_key_count`. Between 1 and 500000. Defaults to 1.
+          example: 10
+          maximum: 500000
+          minimum: 1
+          type: integer
         time_zone:
           description: "along with cron_schedule, specifies when the scheduled automation\
             \ is supposed to run"
@@ -47720,11 +47745,6 @@ components:
           description: |
             When true, the automation also runs against branches of the configured projects. The designated job owner must have permission to create jobs in branches for every configured project; otherwise the request is rejected with 403.
           type: boolean
-      required:
-      - name
-      - project_ids
-      - status_filters
-      - trigger
       title: automations/create/parameters
       type: object
     machine_translation_settings_update_parameters:

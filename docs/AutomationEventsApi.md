@@ -5,7 +5,7 @@ All URIs are relative to *https://api.phrase.com/v2*
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**AccountAutomationEventsList**](AutomationEventsApi.md#AccountAutomationEventsList) | **Get** /accounts/{account_id}/automation_events | List automation events for an account
-[**AutomationEventsList**](AutomationEventsApi.md#AutomationEventsList) | **Get** /accounts/{account_id}/automations/{automation_id}/events | List events for an automation
+[**AutomationEventsList**](AutomationEventsApi.md#AutomationEventsList) | **Get** /accounts/{account_id}/automations/{id}/events | List events for an automation
 
 
 
@@ -35,7 +35,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **xPhraseAppOTP** | **optional.String**| Two-Factor-Authentication token (optional) | 
 **page** | **optional.Int32**| Page number | 
-**perPage** | **optional.Int32**| Limit on the number of objects to be returned, between 1 and 100. 25 by default | 
+**perPage** | **optional.Int32**| Limit on the number of objects to be returned, between 1 and 100. 10 by default | 
 **automationId** | **optional.String**| Filter events to a single automation by its ID. | 
 **state** | **optional.String**| Filter events by outcome state. Unrecognized values are ignored. | 
 **triggeredBy** | **optional.String**| Filter events by what triggered the automation run. Unrecognized values are ignored. | 
@@ -89,7 +89,7 @@ Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **xPhraseAppOTP** | **optional.String**| Two-Factor-Authentication token (optional) | 
 **page** | **optional.Int32**| Page number | 
-**perPage** | **optional.Int32**| Limit on the number of objects to be returned, between 1 and 100. 25 by default | 
+**perPage** | **optional.Int32**| Limit on the number of objects to be returned, between 1 and 100. 10 by default | 
 **state** | **optional.String**| Filter events by outcome state. Unrecognized values are ignored. | 
 **triggeredBy** | **optional.String**| Filter events by what triggered the automation run. Unrecognized values are ignored. | 
 **projectId** | **optional.String**| Filter events by project ID. Accepts a single ID or a comma-separated list of IDs. | 

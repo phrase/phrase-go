@@ -23,4 +23,6 @@ type AutomationEvent struct {
 	Project AutomationEventProject `json:"project,omitempty"`
 	// Error message describing the failure when state is `failure`; null otherwise.
 	Details *NullableString `json:"details,omitempty"`
+	// Why a successful run created no job on purpose; null otherwise.
+	SkipReason *NullableString `json:"skip_reason,omitempty"`
 }

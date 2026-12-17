@@ -45,7 +45,7 @@ func (a *AutomationsApiService) AutomationActivate(ctx _context.Context, account
 	)
 
 	// create path and map variables
-	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{automation_id}/activate"
+	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{id}/activate"
 	localVarPath = strings.Replace(localVarPath, "{"+"account_id"+"}", _neturl.QueryEscape(parameterToString(accountId, "")), -1)
 
 	localVarPath = strings.Replace(localVarPath, "{"+"id"+"}", _neturl.QueryEscape(parameterToString(id, "")), -1)
@@ -273,7 +273,7 @@ func (a *AutomationsApiService) AutomationDeactivate(ctx _context.Context, accou
 	)
 
 	// create path and map variables
-	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{automation_id}/deactivate"
+	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{id}/deactivate"
 	localVarPath = strings.Replace(localVarPath, "{"+"account_id"+"}", _neturl.QueryEscape(parameterToString(accountId, "")), -1)
 
 	localVarPath = strings.Replace(localVarPath, "{"+"id"+"}", _neturl.QueryEscape(parameterToString(id, "")), -1)
@@ -384,7 +384,7 @@ func (a *AutomationsApiService) AutomationDelete(ctx _context.Context, accountId
 	)
 
 	// create path and map variables
-	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{automation_id}"
+	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{id}"
 	localVarPath = strings.Replace(localVarPath, "{"+"account_id"+"}", _neturl.QueryEscape(parameterToString(accountId, "")), -1)
 
 	localVarPath = strings.Replace(localVarPath, "{"+"id"+"}", _neturl.QueryEscape(parameterToString(id, "")), -1)
@@ -479,7 +479,7 @@ func (a *AutomationsApiService) AutomationShow(ctx _context.Context, accountId s
 	)
 
 	// create path and map variables
-	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{automation_id}"
+	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{id}"
 	localVarPath = strings.Replace(localVarPath, "{"+"account_id"+"}", _neturl.QueryEscape(parameterToString(accountId, "")), -1)
 
 	localVarPath = strings.Replace(localVarPath, "{"+"id"+"}", _neturl.QueryEscape(parameterToString(id, "")), -1)
@@ -580,7 +580,7 @@ func (a *AutomationsApiService) AutomationTrigger(ctx _context.Context, accountI
 	)
 
 	// create path and map variables
-	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{automation_id}/trigger"
+	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{id}/trigger"
 	localVarPath = strings.Replace(localVarPath, "{"+"account_id"+"}", _neturl.QueryEscape(parameterToString(accountId, "")), -1)
 
 	localVarPath = strings.Replace(localVarPath, "{"+"id"+"}", _neturl.QueryEscape(parameterToString(id, "")), -1)
@@ -686,7 +686,7 @@ func (a *AutomationsApiService) AutomationUpdate(ctx _context.Context, accountId
 	)
 
 	// create path and map variables
-	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{automation_id}"
+	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{id}"
 	localVarPath = strings.Replace(localVarPath, "{"+"account_id"+"}", _neturl.QueryEscape(parameterToString(accountId, "")), -1)
 
 	localVarPath = strings.Replace(localVarPath, "{"+"id"+"}", _neturl.QueryEscape(parameterToString(id, "")), -1)
@@ -790,7 +790,7 @@ List all automations for an account.  For feature availability, see [Jobs (Strin
   - @param optional nil or *AutomationsListOpts - Optional Parameters:
   - @param "XPhraseAppOTP" (optional.String) -  Two-Factor-Authentication token (optional)
   - @param "Page" (optional.Int32) -  Page number
-  - @param "PerPage" (optional.Int32) -  Limit on the number of objects to be returned, between 1 and 100. 25 by default
+  - @param "PerPage" (optional.Int32) -  Limit on the number of objects to be returned, between 1 and 100. 10 by default
 
 @return []Automation
 */

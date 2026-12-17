@@ -40,7 +40,7 @@ Returns the run history across all automations in the account, newest-first.  Us
   - @param optional nil or *AccountAutomationEventsListOpts - Optional Parameters:
   - @param "XPhraseAppOTP" (optional.String) -  Two-Factor-Authentication token (optional)
   - @param "Page" (optional.Int32) -  Page number
-  - @param "PerPage" (optional.Int32) -  Limit on the number of objects to be returned, between 1 and 100. 25 by default
+  - @param "PerPage" (optional.Int32) -  Limit on the number of objects to be returned, between 1 and 100. 10 by default
   - @param "AutomationId" (optional.String) -  Filter events to a single automation by its ID.
   - @param "State" (optional.String) -  Filter events by outcome state. Unrecognized values are ignored.
   - @param "TriggeredBy" (optional.String) -  Filter events by what triggered the automation run. Unrecognized values are ignored.
@@ -189,7 +189,7 @@ Returns the run history for a specific automation, newest-first.  For feature av
   - @param optional nil or *AutomationEventsListOpts - Optional Parameters:
   - @param "XPhraseAppOTP" (optional.String) -  Two-Factor-Authentication token (optional)
   - @param "Page" (optional.Int32) -  Page number
-  - @param "PerPage" (optional.Int32) -  Limit on the number of objects to be returned, between 1 and 100. 25 by default
+  - @param "PerPage" (optional.Int32) -  Limit on the number of objects to be returned, between 1 and 100. 10 by default
   - @param "State" (optional.String) -  Filter events by outcome state. Unrecognized values are ignored.
   - @param "TriggeredBy" (optional.String) -  Filter events by what triggered the automation run. Unrecognized values are ignored.
   - @param "ProjectId" (optional.String) -  Filter events by project ID. Accepts a single ID or a comma-separated list of IDs.
@@ -210,7 +210,7 @@ func (a *AutomationEventsApiService) AutomationEventsList(ctx _context.Context, 
 	)
 
 	// create path and map variables
-	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{automation_id}/events"
+	localVarPath := a.client.cfg.BasePath + "/accounts/{account_id}/automations/{id}/events"
 	localVarPath = strings.Replace(localVarPath, "{"+"account_id"+"}", _neturl.QueryEscape(parameterToString(accountId, "")), -1)
 
 	localVarPath = strings.Replace(localVarPath, "{"+"id"+"}", _neturl.QueryEscape(parameterToString(id, "")), -1)
