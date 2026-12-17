@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **NameHash** | **string** |  | [optional] 
 **Plural** | **bool** |  | [optional] 
 **UseOrdinalRules** | **bool** |  | [optional] 
+**MaxCharactersAllowed** | **int32** | Max. number of characters translations for this key can have. | [optional] 
 **Tags** | **[]string** |  | [optional] 
 **DataType** | **string** |  | [optional] 
 **CreatedAt** | [**time.Time**](time.Time.md) |  | [optional] 

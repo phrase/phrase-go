@@ -6,12 +6,14 @@ import (
 
 // TranslationKeyDetails struct for TranslationKeyDetails
 type TranslationKeyDetails struct {
-	Id                   string                   `json:"id,omitempty"`
-	Name                 string                   `json:"name,omitempty"`
-	Description          string                   `json:"description,omitempty"`
-	NameHash             string                   `json:"name_hash,omitempty"`
-	Plural               *bool                    `json:"plural,omitempty"`
-	UseOrdinalRules      *bool                    `json:"use_ordinal_rules,omitempty"`
+	Id              string `json:"id,omitempty"`
+	Name            string `json:"name,omitempty"`
+	Description     string `json:"description,omitempty"`
+	NameHash        string `json:"name_hash,omitempty"`
+	Plural          *bool  `json:"plural,omitempty"`
+	UseOrdinalRules *bool  `json:"use_ordinal_rules,omitempty"`
+	// Max. number of characters translations for this key can have.
+	MaxCharactersAllowed int32                    `json:"max_characters_allowed,omitempty"`
 	Tags                 []string                 `json:"tags,omitempty"`
 	DataType             string                   `json:"data_type,omitempty"`
 	CreatedAt            time.Time                `json:"created_at,omitempty"`
@@ -19,7 +21,6 @@ type TranslationKeyDetails struct {
 	LinkedKey            *TranslationKeyLinkedKey `json:"linked_key,omitempty"`
 	NamePlural           string                   `json:"name_plural,omitempty"`
 	CommentsCount        int32                    `json:"comments_count,omitempty"`
-	MaxCharactersAllowed int32                    `json:"max_characters_allowed,omitempty"`
 	ScreenshotUrl        string                   `json:"screenshot_url,omitempty"`
 	Unformatted          *bool                    `json:"unformatted,omitempty"`
 	XmlSpacePreserve     *bool                    `json:"xml_space_preserve,omitempty"`

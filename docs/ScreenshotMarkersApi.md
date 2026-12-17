@@ -5,9 +5,9 @@ All URIs are relative to *https://api.phrase.com/v2*
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**ScreenshotMarkerCreate**](ScreenshotMarkersApi.md#ScreenshotMarkerCreate) | **Post** /projects/{project_id}/screenshots/{screenshot_id}/markers | Create a screenshot marker
-[**ScreenshotMarkerDelete**](ScreenshotMarkersApi.md#ScreenshotMarkerDelete) | **Delete** /projects/{project_id}/screenshots/{screenshot_id}/markers | Delete a screenshot marker
+[**ScreenshotMarkerDelete**](ScreenshotMarkersApi.md#ScreenshotMarkerDelete) | **Delete** /projects/{project_id}/screenshots/{screenshot_id}/markers/{id} | Delete a screenshot marker
 [**ScreenshotMarkerShow**](ScreenshotMarkersApi.md#ScreenshotMarkerShow) | **Get** /projects/{project_id}/screenshots/{screenshot_id}/markers/{id} | Get a single screenshot marker
-[**ScreenshotMarkerUpdate**](ScreenshotMarkersApi.md#ScreenshotMarkerUpdate) | **Patch** /projects/{project_id}/screenshots/{screenshot_id}/markers | Update a screenshot marker
+[**ScreenshotMarkerUpdate**](ScreenshotMarkersApi.md#ScreenshotMarkerUpdate) | **Patch** /projects/{project_id}/screenshots/{screenshot_id}/markers/{id} | Update a screenshot marker
 [**ScreenshotMarkersList**](ScreenshotMarkersApi.md#ScreenshotMarkersList) | **Get** /projects/{project_id}/screenshots/{id}/markers | List screenshot markers
 
 
@@ -60,7 +60,7 @@ Name | Type | Description  | Notes
 
 ## ScreenshotMarkerDelete
 
-> ScreenshotMarkerDelete(ctx, projectId, screenshotId, optional)
+> ScreenshotMarkerDelete(ctx, projectId, screenshotId, id, optional)
 
 Delete a screenshot marker
 
@@ -74,6 +74,7 @@ Name | Type | Description  | Notes
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
 **projectId** | **string**| Project ID | 
 **screenshotId** | **string**| Screenshot ID | 
+**id** | **string**| ID | 
  **optional** | ***ScreenshotMarkerDeleteOpts** | optional parameters | nil if no parameters
 
 ### Optional Parameters
@@ -153,7 +154,7 @@ Name | Type | Description  | Notes
 
 ## ScreenshotMarkerUpdate
 
-> ScreenshotMarker ScreenshotMarkerUpdate(ctx, projectId, screenshotId, screenshotMarkerUpdateParameters, optional)
+> ScreenshotMarker ScreenshotMarkerUpdate(ctx, projectId, screenshotId, id, screenshotMarkerUpdateParameters, optional)
 
 Update a screenshot marker
 
@@ -167,6 +168,7 @@ Name | Type | Description  | Notes
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
 **projectId** | **string**| Project ID | 
 **screenshotId** | **string**| Screenshot ID | 
+**id** | **string**| ID | 
 **screenshotMarkerUpdateParameters** | [**ScreenshotMarkerUpdateParameters**](ScreenshotMarkerUpdateParameters.md)|  | 
  **optional** | ***ScreenshotMarkerUpdateOpts** | optional parameters | nil if no parameters
 
