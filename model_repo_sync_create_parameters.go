@@ -18,8 +18,10 @@ type RepoSyncCreateParameters struct {
 	PrBranch string `json:"pr_branch,omitempty"`
 	// Enable automatic import of translations triggered by pushes to the repository.
 	AutoImport *bool `json:"auto_import,omitempty"`
-	// Personal access token for the git provider. Required when `connection_type` is `token` or `self_hosted`; not used for `github_app`. Accepted only when the request is authenticated via an `Authorization: Bearer` header or HTTP Basic credentials. When the request is authenticated via the `access_token` query or body parameter, this field is not accepted and the request returns `422`.
+	// Personal access token for the git provider. Required when `connection_type` is `token` or `self_hosted`; not used for `github_app`. Accepted only when the request is authenticated via an `Authorization: Bearer` header or HTTP Basic credentials. When the request is authenticated via the `access_token` query or body parameter, this field is not accepted and the request returns `422`. This parameter is deprecated. Please use `git_access_token` instead.
 	AccessToken string `json:"access_token,omitempty"`
+	// Git access token for the repository. Always used as the git credential, regardless of how the request is authenticated. When both `access_token` and `git_access_token` are supplied, `git_access_token` takes precedence.
+	GitAccessToken string `json:"git_access_token,omitempty"`
 	// Custom API endpoint URL for self-hosted Git instances. Required when `connection_type` is `self_hosted`.
 	CustomApiEndpoint string `json:"custom_api_endpoint,omitempty"`
 	// Code of the user who will own this repo sync. Automated actions run as this user. Defaults to the account owner when not set.
