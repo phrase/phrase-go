@@ -70,7 +70,7 @@ type Configuration struct {
 }
 
 func ClientVersion() string {
-	return "4.43.1"
+	return "4.44.0"
 }
 
 func getUserAgent() string {
