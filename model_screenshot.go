@@ -6,7 +6,7 @@ import (
 
 // Screenshot struct for Screenshot
 type Screenshot struct {
-	Id            string    `json:"id,omitempty"`
+	Id            string    `json:"id"`
 	Name          string    `json:"name,omitempty"`
 	Description   string    `json:"description,omitempty"`
 	ScreenshotUrl string    `json:"screenshot_url,omitempty"`

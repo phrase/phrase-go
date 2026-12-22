@@ -6,7 +6,7 @@ import (
 
 // WebhookDelivery struct for WebhookDelivery
 type WebhookDelivery struct {
-	Id                 string    `json:"id,omitempty"`
+	Id                 string    `json:"id"`
 	WebhookId          string    `json:"webhook_id,omitempty"`
 	ResponseStatusCode int32     `json:"response_status_code,omitempty"`
 	DeliveredAt        time.Time `json:"delivered_at,omitempty"`

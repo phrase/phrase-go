@@ -6,7 +6,7 @@ import (
 
 // JobLocale struct for JobLocale
 type JobLocale struct {
-	Id                     string               `json:"id,omitempty"`
+	Id                     string               `json:"id"`
 	Job                    JobPreview           `json:"job,omitempty"`
 	Locale                 LocalePreview        `json:"locale,omitempty"`
 	Users                  []LocaleUserPreview  `json:"users,omitempty"`

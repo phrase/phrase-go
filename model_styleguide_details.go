@@ -6,7 +6,7 @@ import (
 
 // StyleguideDetails struct for StyleguideDetails
 type StyleguideDetails struct {
-	Id                 string    `json:"id,omitempty"`
+	Id                 string    `json:"id"`
 	Title              string    `json:"title,omitempty"`
 	CreatedAt          time.Time `json:"created_at,omitempty"`
 	UpdatedAt          time.Time `json:"updated_at,omitempty"`

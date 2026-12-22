@@ -6,7 +6,7 @@ import (
 
 // RepoSync struct for RepoSync
 type RepoSync struct {
-	Id string `json:"id,omitempty"`
+	Id string `json:"id"`
 	// Optional custom display name for this repo sync. When null or blank, the sync is displayed using the associated project name.
 	Name       *NullableString `json:"name,omitempty"`
 	Project    ProjectShort    `json:"project,omitempty"`

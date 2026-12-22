@@ -6,7 +6,7 @@ import (
 
 // CommentReaction struct for CommentReaction
 type CommentReaction struct {
-	Id        string      `json:"id,omitempty"`
+	Id        string      `json:"id"`
 	Emoji     string      `json:"emoji,omitempty"`
 	CreatedAt time.Time   `json:"created_at,omitempty"`
 	UpdatedAt time.Time   `json:"updated_at,omitempty"`

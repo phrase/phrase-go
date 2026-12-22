@@ -6,7 +6,7 @@ import (
 
 // LocaleDetails struct for LocaleDetails
 type LocaleDetails struct {
-	Id                 string        `json:"id,omitempty"`
+	Id                 string        `json:"id"`
 	Name               string        `json:"name,omitempty"`
 	Code               string        `json:"code,omitempty"`
 	Default            *bool         `json:"default,omitempty"`

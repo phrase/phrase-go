@@ -6,7 +6,7 @@ import (
 
 // LocaleDownload struct for LocaleDownload
 type LocaleDownload struct {
-	Id string `json:"id,omitempty"`
+	Id string `json:"id"`
 	// The status of the download request. Possible values are `processing`, `completed`, and `error`.
 	Status      string               `json:"status,omitempty"`
 	Result      LocaleDownloadResult `json:"result,omitempty"`

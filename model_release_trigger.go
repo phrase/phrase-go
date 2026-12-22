@@ -6,7 +6,7 @@ import (
 
 // ReleaseTrigger struct for ReleaseTrigger
 type ReleaseTrigger struct {
-	Id     string `json:"id,omitempty"`
+	Id     string `json:"id"`
 	Branch string `json:"branch,omitempty"`
 	// Cron schedule for the scheduler. Read more about the format of this field at https://en.wikipedia.org/wiki/Cron
 	CronSchedule string `json:"cron_schedule,omitempty"`

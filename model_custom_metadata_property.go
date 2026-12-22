@@ -6,7 +6,7 @@ import (
 
 // CustomMetadataProperty struct for CustomMetadataProperty
 type CustomMetadataProperty struct {
-	Id           string                 `json:"id,omitempty"`
+	Id           string                 `json:"id"`
 	Name         string                 `json:"name,omitempty"`
 	Description  string                 `json:"description,omitempty"`
 	DataType     CustomMetadataDataType `json:"data_type,omitempty"`

@@ -6,7 +6,7 @@ import (
 
 // ProjectShort struct for ProjectShort
 type ProjectShort struct {
-	Id         string    `json:"id,omitempty"`
+	Id         string    `json:"id"`
 	Name       string    `json:"name,omitempty"`
 	MainFormat string    `json:"main_format,omitempty"`
 	CreatedAt  time.Time `json:"created_at,omitempty"`

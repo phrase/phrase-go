@@ -6,7 +6,7 @@ import (
 
 // TranslationDetails struct for TranslationDetails
 type TranslationDetails struct {
-	Id                string            `json:"id,omitempty"`
+	Id                string            `json:"id"`
 	Content           string            `json:"content"`
 	Unverified        *bool             `json:"unverified,omitempty"`
 	Excluded          *bool             `json:"excluded,omitempty"`

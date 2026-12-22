@@ -6,7 +6,7 @@ import (
 
 // RepoSyncEvent struct for RepoSyncEvent
 type RepoSyncEvent struct {
-	Id        string    `json:"id,omitempty"`
+	Id        string    `json:"id"`
 	Type      string    `json:"type,omitempty"`
 	CreatedAt time.Time `json:"created_at,omitempty"`
 	Status    string    `json:"status,omitempty"`

@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | **string** |  | [optional] 
+**Id** | **string** |  | 
 **Status** | **string** | The status of the download request. Possible values are &#x60;processing&#x60;, &#x60;completed&#x60;, and &#x60;error&#x60;.  | [optional] 
 **Result** | [**LocaleDownloadResult**](LocaleDownloadResult.md) |  | [optional] 
 **Params** | [**LocaleDownloadParams**](LocaleDownloadParams.md) |  | [optional] 

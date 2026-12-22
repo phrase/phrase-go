@@ -7,7 +7,7 @@ import (
 // Note struct for Note
 type Note struct {
 	// Unique code identifying the note.
-	Id string `json:"id,omitempty"`
+	Id string `json:"id"`
 	// Markdown-formatted content of the note (max 65,535 characters).
 	Body      string    `json:"body,omitempty"`
 	CreatedAt time.Time `json:"created_at,omitempty"`

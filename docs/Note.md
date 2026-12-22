@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | **string** | Unique code identifying the note. | [optional] 
+**Id** | **string** | Unique code identifying the note. | 
 **Body** | **string** | Markdown-formatted content of the note (max 65,535 characters). | [optional] 
 **CreatedAt** | [**time.Time**](time.Time.md) |  | [optional] 
 **UpdatedAt** | [**time.Time**](time.Time.md) |  | [optional] 

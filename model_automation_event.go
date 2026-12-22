@@ -7,7 +7,7 @@ import (
 // AutomationEvent struct for AutomationEvent
 type AutomationEvent struct {
 	// Unique identifier of the automation event.
-	Id string `json:"id,omitempty"`
+	Id string `json:"id"`
 	// Identifier of the automation that produced this event.
 	AutomationId string `json:"automation_id,omitempty"`
 	// Outcome of the automation run.

@@ -6,7 +6,7 @@ import (
 
 // TranslationKeyDetails struct for TranslationKeyDetails
 type TranslationKeyDetails struct {
-	Id              string `json:"id,omitempty"`
+	Id              string `json:"id"`
 	Name            string `json:"name,omitempty"`
 	Description     string `json:"description,omitempty"`
 	NameHash        string `json:"name_hash,omitempty"`

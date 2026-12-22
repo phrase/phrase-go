@@ -2,7 +2,7 @@ package phrase
 
 // MemberProjectDetail struct for MemberProjectDetail
 type MemberProjectDetail struct {
-	Id                 string                                 `json:"id,omitempty"`
+	Id                 string                                 `json:"id"`
 	Email              string                                 `json:"email,omitempty"`
 	Username           string                                 `json:"username,omitempty"`
 	Role               string                                 `json:"role,omitempty"`

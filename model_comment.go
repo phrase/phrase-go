@@ -6,7 +6,7 @@ import (
 
 // Comment struct for Comment
 type Comment struct {
-	Id             string          `json:"id,omitempty"`
+	Id             string          `json:"id"`
 	Message        string          `json:"message,omitempty"`
 	HasReplies     *bool           `json:"has_replies,omitempty"`
 	User           UserPreview     `json:"user,omitempty"`

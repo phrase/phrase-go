@@ -6,7 +6,7 @@ import (
 
 // CurrentUser struct for CurrentUser
 type CurrentUser struct {
-	Id        string    `json:"id,omitempty"`
+	Id        string    `json:"id"`
 	Username  string    `json:"username,omitempty"`
 	Name      string    `json:"name,omitempty"`
 	Email     string    `json:"email,omitempty"`

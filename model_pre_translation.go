@@ -6,7 +6,7 @@ import (
 
 // PreTranslation struct for PreTranslation
 type PreTranslation struct {
-	Id string `json:"id,omitempty"`
+	Id string `json:"id"`
 	// Current execution state of the pre-translation job. Jobs start as `pending` while queued, transition to `running` while executing, and settle to `success` or `error`.
 	Status string `json:"status,omitempty"`
 	// Resource type that was pre-translated.

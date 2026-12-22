@@ -6,7 +6,7 @@ import (
 
 // Upload struct for Upload
 type Upload struct {
-	Id       string `json:"id,omitempty"`
+	Id       string `json:"id"`
 	Filename string `json:"filename,omitempty"`
 	Format   string `json:"format,omitempty"`
 	// Processing state of the upload: `initialized`, `processing`, `success`, or `error`. `error` means processing failed — for example the file could not be parsed, or a provided `file_format` didn't match the file's actual content. Poll this field until it leaves `initialized`/`processing` to get the final outcome.

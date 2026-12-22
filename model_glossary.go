@@ -6,7 +6,7 @@ import (
 
 // Glossary struct for Glossary
 type Glossary struct {
-	Id   string `json:"id,omitempty"`
+	Id   string `json:"id"`
 	Name string `json:"name,omitempty"`
 	// Number of terms in the glossary.
 	TermsCount int32          `json:"terms_count,omitempty"`

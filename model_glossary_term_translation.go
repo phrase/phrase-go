@@ -6,7 +6,7 @@ import (
 
 // GlossaryTermTranslation struct for GlossaryTermTranslation
 type GlossaryTermTranslation struct {
-	Id         string    `json:"id,omitempty"`
+	Id         string    `json:"id"`
 	LocaleCode string    `json:"locale_code,omitempty"`
 	Content    string    `json:"content,omitempty"`
 	CreatedAt  time.Time `json:"created_at,omitempty"`

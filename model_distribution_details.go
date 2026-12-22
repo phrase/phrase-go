@@ -6,7 +6,7 @@ import (
 
 // DistributionDetails struct for DistributionDetails
 type DistributionDetails struct {
-	Id           string           `json:"id,omitempty"`
+	Id           string           `json:"id"`
 	Name         string           `json:"name,omitempty"`
 	Project      ProjectShort     `json:"project,omitempty"`
 	Platforms    []string         `json:"platforms,omitempty"`

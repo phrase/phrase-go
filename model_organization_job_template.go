@@ -6,7 +6,7 @@ import (
 
 // OrganizationJobTemplate struct for OrganizationJobTemplate
 type OrganizationJobTemplate struct {
-	Id       string `json:"id,omitempty"`
+	Id       string `json:"id"`
 	Name     string `json:"name,omitempty"`
 	Briefing string `json:"briefing,omitempty"`
 	// When `true`, jobs created from this template are auto-translated on creation. Maps to the `autotranslate` field on the request body.

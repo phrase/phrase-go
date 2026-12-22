@@ -6,7 +6,7 @@ import (
 
 // JobTemplate struct for JobTemplate
 type JobTemplate struct {
-	Id       string       `json:"id,omitempty"`
+	Id       string       `json:"id"`
 	Name     string       `json:"name,omitempty"`
 	Briefing string       `json:"briefing,omitempty"`
 	Project  ProjectShort `json:"project,omitempty"`

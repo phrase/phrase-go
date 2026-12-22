@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | **string** |  | [optional] 
+**Id** | **string** |  | 
 **Presentation** | Pointer to [**NullableScreenshotMarkerPresentation**](ScreenshotMarkerPresentation.md) |  | [optional] 
 **PresentationType** | **string** | Marker presentation style. The default value is &#x60;default&#x60;.  | [optional] 
 **CreatedAt** | [**time.Time**](time.Time.md) |  | [optional] 

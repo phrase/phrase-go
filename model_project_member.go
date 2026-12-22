@@ -6,7 +6,7 @@ import (
 
 // ProjectMember struct for ProjectMember
 type ProjectMember struct {
-	Id        string    `json:"id,omitempty"`
+	Id        string    `json:"id"`
 	Username  string    `json:"username,omitempty"`
 	Name      string    `json:"name,omitempty"`
 	Position  string    `json:"position,omitempty"`

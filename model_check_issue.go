@@ -6,7 +6,7 @@ import (
 
 // CheckIssue struct for CheckIssue
 type CheckIssue struct {
-	Id string `json:"id,omitempty"`
+	Id string `json:"id"`
 	// Identifier of the check that reported this issue. One of: `translation_content_length`, `translation_placeholder_usage`, `translation_glossary_usage`.
 	CheckName string `json:"check_name,omitempty"`
 	// Current state of the check issue. One of: `active`, `solved`, `dismissed`.

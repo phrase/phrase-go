@@ -6,7 +6,7 @@ import (
 
 // Account struct for Account
 type Account struct {
-	Id             string    `json:"id,omitempty"`
+	Id             string    `json:"id"`
 	Name           string    `json:"name,omitempty"`
 	Slug           string    `json:"slug,omitempty"`
 	Company        string    `json:"company,omitempty"`

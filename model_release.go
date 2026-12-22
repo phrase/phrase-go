@@ -6,7 +6,7 @@ import (
 
 // Release struct for Release
 type Release struct {
-	Id            string          `json:"id,omitempty"`
+	Id            string          `json:"id"`
 	Version       int32           `json:"version,omitempty"`
 	AppMinVersion string          `json:"app_min_version,omitempty"`
 	AppMaxVersion string          `json:"app_max_version,omitempty"`

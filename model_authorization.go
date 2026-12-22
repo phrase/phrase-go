@@ -6,7 +6,7 @@ import (
 
 // Authorization struct for Authorization
 type Authorization struct {
-	Id             string    `json:"id,omitempty"`
+	Id             string    `json:"id"`
 	Note           string    `json:"note,omitempty"`
 	TokenLastEight string    `json:"token_last_eight,omitempty"`
 	HashedToken    string    `json:"hashed_token,omitempty"`

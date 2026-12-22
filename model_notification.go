@@ -6,7 +6,7 @@ import (
 
 // Notification struct for Notification
 type Notification struct {
-	Id          string                 `json:"id,omitempty"`
+	Id          string                 `json:"id"`
 	EventName   string                 `json:"event_name,omitempty"`
 	CreatedAt   time.Time              `json:"created_at,omitempty"`
 	UpdatedAt   time.Time              `json:"updated_at,omitempty"`

@@ -6,7 +6,7 @@ import (
 
 // GlossaryTerm struct for GlossaryTerm
 type GlossaryTerm struct {
-	Id            string                    `json:"id,omitempty"`
+	Id            string                    `json:"id"`
 	Term          string                    `json:"term,omitempty"`
 	Description   string                    `json:"description,omitempty"`
 	Translatable  *bool                     `json:"translatable,omitempty"`

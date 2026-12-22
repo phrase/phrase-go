@@ -6,7 +6,7 @@ import (
 
 // ProjectDetails struct for ProjectDetails
 type ProjectDetails struct {
-	Id                                             string      `json:"id,omitempty"`
+	Id                                             string      `json:"id"`
 	Name                                           string      `json:"name,omitempty"`
 	Slug                                           string      `json:"slug,omitempty"`
 	MainFormat                                     string      `json:"main_format,omitempty"`

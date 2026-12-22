@@ -6,7 +6,7 @@ import (
 
 // ProjectLocales struct for ProjectLocales
 type ProjectLocales struct {
-	Id          string          `json:"id,omitempty"`
+	Id          string          `json:"id"`
 	Name        string          `json:"name,omitempty"`
 	ProjectRole string          `json:"project_role,omitempty"`
 	MainFormat  string          `json:"main_format,omitempty"`

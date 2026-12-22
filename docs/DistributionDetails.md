@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | **string** |  | [optional] 
+**Id** | **string** |  | 
 **Name** | **string** |  | [optional] 
 **Project** | [**ProjectShort**](ProjectShort.md) |  | [optional] 
 **Platforms** | **[]string** |  | [optional] 

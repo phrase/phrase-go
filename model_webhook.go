@@ -6,7 +6,7 @@ import (
 
 // Webhook struct for Webhook
 type Webhook struct {
-	Id              string    `json:"id,omitempty"`
+	Id              string    `json:"id"`
 	CallbackUrl     string    `json:"callback_url,omitempty"`
 	Description     string    `json:"description,omitempty"`
 	Events          []string  `json:"events,omitempty"`

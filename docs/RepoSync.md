@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | **string** |  | [optional] 
+**Id** | **string** |  | 
 **Name** | Pointer to **NullableString** | Optional custom display name for this repo sync. When null or blank, the sync is displayed using the associated project name.  | [optional] 
 **Project** | [**ProjectShort**](ProjectShort.md) |  | [optional] 
 **Provider** | **string** |  | [optional] 

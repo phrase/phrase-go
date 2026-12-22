@@ -39377,6 +39377,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: authorization
       type: object
     authorization_with_token:
@@ -39406,6 +39408,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: blacklisted_key
       type: object
     check_issue:
@@ -39478,6 +39482,8 @@ components:
           type: string
         translation:
           $ref: '#/components/schemas/translation'
+      required:
+      - id
       title: check_issue
       type: object
     branch_comparison:
@@ -39624,6 +39630,8 @@ components:
           items:
             $ref: '#/components/schemas/locale_preview'
           type: array
+      required:
+      - id
       title: comment
       type: object
     comment_reaction:
@@ -39655,6 +39663,8 @@ components:
           $ref: '#/components/schemas/comment'
         user:
           $ref: '#/components/schemas/user_preview'
+      required:
+      - id
       title: comment_reaction
       type: object
     custom_metadata_property:
@@ -39704,6 +39714,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: custom_metadata_property
       type: object
     custom_metadata_data_type:
@@ -39755,6 +39767,8 @@ components:
           type: boolean
         use_ordinal_rules:
           type: boolean
+      required:
+      - id
       title: key_preview
       type: object
       example: null
@@ -39792,6 +39806,8 @@ components:
           type: string
         company_logo_url:
           type: string
+      required:
+      - id
       title: account
       type: object
     account_details:
@@ -39884,6 +39900,8 @@ components:
           items:
             $ref: '#/components/schemas/member_spaces_inner'
           type: array
+      required:
+      - id
       title: member
       type: object
     member_project_detail:
@@ -39951,6 +39969,8 @@ components:
           items:
             $ref: '#/components/schemas/member_project_detail_project_roles_inner'
           type: array
+      required:
+      - id
       title: member_project_detail
       type: object
     invitation:
@@ -40064,6 +40084,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: figma_attachment
       type: object
     glossary:
@@ -40108,6 +40130,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: glossary
       type: object
     glossary_term:
@@ -40153,6 +40177,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: glossary_term
       type: object
     glossary_term_translation:
@@ -40175,6 +40201,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: glossary_term_translation
       type: object
     project_short:
@@ -40197,6 +40225,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: project_short
       type: object
     project_locales:
@@ -40223,6 +40253,8 @@ components:
           updated_at:
             format: date-time
             type: string
+        required:
+        - id
         title: project_member_specific
         type: object
       - example:
@@ -40380,6 +40412,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: locale
       type: object
     locale_download:
@@ -40421,6 +40455,8 @@ components:
         completed_at:
           format: date-time
           type: string
+      required:
+      - id
       title: Async Locale Download
       type: object
     locale_statistics:
@@ -40519,6 +40555,8 @@ components:
           type: string
         role:
           type: string
+      required:
+      - id
       title: locale_user_preview
       type: object
       example: null
@@ -40530,6 +40568,8 @@ components:
           type: string
         role:
           type: string
+      required:
+      - id
       title: locale_team_preview
       type: object
       example: null
@@ -40599,6 +40639,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: upload
       type: object
     format:
@@ -40711,6 +40753,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       type: object
     project:
       example:
@@ -40748,6 +40792,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: project
       type: object
     project_details:
@@ -40883,6 +40929,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: styleguide
       type: object
     styleguide_preview:
@@ -40894,6 +40942,8 @@ components:
           type: string
         title:
           type: string
+      required:
+      - id
       title: styleguide_preview
       type: object
     styleguide_details:
@@ -41038,6 +41088,8 @@ components:
           type: string
         linked_translation:
           $ref: '#/components/schemas/translation_parent'
+      required:
+      - id
       title: translation
       type: object
     translation_details:
@@ -41100,6 +41152,8 @@ components:
           type: string
         linked_key:
           $ref: '#/components/schemas/translation_key_linked_key'
+      required:
+      - id
       title: translation_key
       type: object
     translation_key_details:
@@ -41181,6 +41235,8 @@ components:
           description: The parent key's name.
           example: home.welcome.title
           type: string
+      required:
+      - id
       title: translation_key_linked_key_parent
       type: object
     affected_resources:
@@ -41263,6 +41319,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: translation_order
       type: object
     pre_translation:
@@ -41310,6 +41368,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       type: object
     translation_query:
       description: |
@@ -41398,6 +41458,8 @@ components:
           type: string
         gravatar_uid:
           type: string
+      required:
+      - id
       title: user_preview
       type: object
     user_short:
@@ -41415,6 +41477,8 @@ components:
           type: string
         gravatar_uid:
           type: string
+      required:
+      - id
       title: user_short
       type: object
     user:
@@ -41440,6 +41504,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: user
       type: object
     current_user:
@@ -41471,6 +41537,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: user
       type: object
     webhook:
@@ -41504,6 +41572,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: webhook
       type: object
     webhook_delivery:
@@ -41533,6 +41603,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: webhook delivery
       type: object
     space:
@@ -41574,6 +41646,8 @@ components:
           items:
             $ref: '#/components/schemas/project'
           type: array
+      required:
+      - id
       title: space
       type: object
     team:
@@ -41621,6 +41695,8 @@ components:
           items:
             $ref: '#/components/schemas/user_preview'
           type: array
+      required:
+      - id
       title: team
       type: object
     team_detail:
@@ -41671,6 +41747,8 @@ components:
           items:
             $ref: '#/components/schemas/user'
           type: array
+      required:
+      - id
       title: team
       type: object
     team_short:
@@ -41690,6 +41768,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: team_short
       type: object
     job:
@@ -41750,6 +41830,8 @@ components:
           format: date-time
           nullable: true
           type: string
+      required:
+      - id
       title: job
       type: object
     job_annotation:
@@ -41869,6 +41951,8 @@ components:
           type: string
         state:
           type: string
+      required:
+      - id
       title: job_preview
       type: object
       example: null
@@ -41927,6 +42011,8 @@ components:
           items:
             $ref: '#/components/schemas/job_annotation_short'
           type: array
+      required:
+      - id
       title: job_locale
       type: object
     job_template:
@@ -41963,6 +42049,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: job_template
       type: object
     job_template_details:
@@ -42031,6 +42119,8 @@ components:
           items:
             $ref: '#/components/schemas/locale_team_preview'
           type: array
+      required:
+      - id
       title: job_template_locale
       type: object
     job_comment:
@@ -42063,6 +42153,8 @@ components:
           items:
             $ref: '#/components/schemas/user_preview'
           type: array
+      required:
+      - id
       title: job_comment
       type: object
     branch:
@@ -42162,6 +42254,8 @@ components:
           format: date-time
           nullable: true
           type: string
+      required:
+      - id
       title: distribution
       type: object
     distribution_details:
@@ -42258,6 +42352,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: release_preview
       type: object
     release:
@@ -42318,6 +42414,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: release
       type: object
     release_trigger:
@@ -42372,6 +42470,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: release_trigger
       type: object
     screenshot:
@@ -42400,6 +42500,8 @@ components:
           type: string
         markers_count:
           type: integer
+      required:
+      - id
       title: screenshot
       type: object
     screenshot_marker:
@@ -42442,6 +42544,8 @@ components:
           type: string
         translation_key:
           $ref: '#/components/schemas/translation_key'
+      required:
+      - id
       title: screenshot_marker
       type: object
     variable:
@@ -42560,6 +42664,8 @@ components:
           $ref: '#/components/schemas/account'
         group:
           $ref: '#/components/schemas/notification_group'
+      required:
+      - id
       title: notification
       type: object
     notification_group:
@@ -42579,6 +42685,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: notification_group
       type: object
     notification_group_detail:
@@ -42656,6 +42764,8 @@ components:
           type: integer
         latest_notification:
           $ref: '#/components/schemas/notification'
+      required:
+      - id
       title: notification_group_detail
       type: object
     organization_job_template:
@@ -42687,6 +42797,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: organization_job_template
       type: object
     organization_job_template_details:
@@ -42857,6 +42969,8 @@ components:
           type: array
         export_schedule:
           $ref: '#/components/schemas/repo_sync_export_schedule'
+      required:
+      - id
       title: repo_sync
       type: object
     repo_sync_event:
@@ -42911,6 +43025,8 @@ components:
             $ref: '#/components/schemas/repo_sync_event_uploads_inner'
           nullable: true
           type: array
+      required:
+      - id
       title: repo_sync_event
       type: object
     automation:
@@ -43001,6 +43117,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: automation
       type: object
     automation_event:
@@ -43065,6 +43183,8 @@ components:
           - below_minimum_key_count
           nullable: true
           type: string
+      required:
+      - id
       title: automation_event
       type: object
     machine_translation_settings:
@@ -43192,6 +43312,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: document
       type: object
     document_delete_422_response_errors_inner:
@@ -45836,6 +45958,8 @@ components:
         updated_at:
           format: date-time
           type: string
+      required:
+      - id
       title: project_member
       type: object
     member_update_settings_parameters:
@@ -47916,6 +48040,8 @@ components:
           type: string
         projects_count:
           type: integer
+      required:
+      - id
       title: space
       type: object
     tag_with_stats_1_statistics:
@@ -47947,6 +48073,8 @@ components:
           type: string
         content:
           type: string
+      required:
+      - id
       title: translation_parent
       type: object
     branch_name:
@@ -47963,6 +48091,8 @@ components:
           type: string
         name:
           type: string
+      required:
+      - id
       title: job_template_preview
       type: object
       example: null

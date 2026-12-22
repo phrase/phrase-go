@@ -6,7 +6,7 @@ import (
 
 // ScreenshotMarker struct for ScreenshotMarker
 type ScreenshotMarker struct {
-	Id           string                        `json:"id,omitempty"`
+	Id           string                        `json:"id"`
 	Presentation *ScreenshotMarkerPresentation `json:"presentation,omitempty"`
 	// Marker presentation style. The default value is `default`.
 	PresentationType string         `json:"presentation_type,omitempty"`

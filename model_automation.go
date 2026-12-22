@@ -6,7 +6,7 @@ import (
 
 // Automation struct for Automation
 type Automation struct {
-	Id      string `json:"id,omitempty"`
+	Id      string `json:"id"`
 	Name    string `json:"name,omitempty"`
 	Status  string `json:"status,omitempty"`
 	Trigger string `json:"trigger,omitempty"`

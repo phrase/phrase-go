@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | **string** |  | [optional] 
+**Id** | **string** |  | 
 **WebhookId** | **string** |  | [optional] 
 **ResponseStatusCode** | **int32** |  | [optional] 
 **DeliveredAt** | [**time.Time**](time.Time.md) |  | [optional] 

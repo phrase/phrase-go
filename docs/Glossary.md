@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | **string** |  | [optional] 
+**Id** | **string** |  | 
 **Name** | **string** |  | [optional] 
 **TermsCount** | **int32** | Number of terms in the glossary. | [optional] 
 **Projects** | [**[]ProjectShort**](ProjectShort.md) |  | [optional] 

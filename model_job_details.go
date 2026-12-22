@@ -6,7 +6,7 @@ import (
 
 // JobDetails struct for JobDetails
 type JobDetails struct {
-	Id        string        `json:"id,omitempty"`
+	Id        string        `json:"id"`
 	Name      string        `json:"name,omitempty"`
 	Briefing  string        `json:"briefing,omitempty"`
 	DueDate   *NullableTime `json:"due_date,omitempty"`

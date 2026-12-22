@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | **string** |  | [optional] 
+**Id** | **string** |  | 
 **Name** | **string** |  | [optional] 
 **Briefing** | **string** |  | [optional] 
 **DueDate** | Pointer to [**NullableTime**](time.Time.md) |  | [optional] 
